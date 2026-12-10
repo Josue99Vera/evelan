@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "plan-e",
-    "slug": "plan-e",
+    "name": "evelan",
+    "slug": "evelan",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "plan-e",
+    "scheme": "evelan",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon"
